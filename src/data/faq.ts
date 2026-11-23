@@ -31,6 +31,12 @@ export const faqData: FAQItem[] = [
       'Yes. You can register for as many events as you like across all three worlds, as long as their timings do not clash. Check the schedule before you sign up.',
   },
   {
+    id: 'full-day',
+    question: 'An event is listed as full day. Do I get the whole day off?',
+    answer:
+      'No. The timings shown are the longest an event can run. If an event finishes early, participants leave when it ends, and if you are knocked out, you leave at that point. Yellow forms are given only for the time you were actually present at the event.',
+  },
+  {
     id: 'venue',
     question: 'Where does NEXUS take place?',
     answer: `All events are held at ${siteConfig.institution}, ${siteConfig.campus}. Each event card lists its venue.`,
