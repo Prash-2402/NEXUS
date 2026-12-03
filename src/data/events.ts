@@ -227,7 +227,7 @@ export const eventsData: NexusEvent[] = [
       'An entrepreneurial team competition: present your business idea, demonstrate the concept and convince the judges of its potential. Proposals are submitted in advance and the top 12 teams make the final.',
     format: 'Team of exactly 4 · Top 12 in the final',
     eligibility: 'Teams of exactly 4. Submit a business proposal for shortlisting.',
-    sessions: [{ date: '2026-12-04', time: '9:00 AM – 4:00 PM' }],
+    sessions: [{ date: '2026-12-04', time: '9:00 AM – 1:00 PM' }],
     venue: 'Block 1 Auditorium',
     poc: 'Prajwal S & Swetha',
     note: 'Submit your proposal before the event. Only the top 12 shortlisted teams are invited to the final round.',
