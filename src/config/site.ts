@@ -52,10 +52,10 @@ export const siteConfig: SiteConfig = {
   campus: 'Kengeri Campus, Bangalore',
   location: 'Bangalore, India',
   dates: {
-    display: '21 November – 5 December 2026',
-    short: '21 Nov – 5 Dec 2026',
+    display: '21 November – 7 December 2026',
+    short: '21 Nov – 7 Dec 2026',
     startDate: '2026-11-21T09:00:00+05:30',
-    endDate: '2026-12-05T18:00:00+05:30',
+    endDate: '2026-12-07T13:00:00+05:30',
     timezone: 'Asia/Kolkata',
   },
   registration: {
@@ -67,7 +67,6 @@ export const siteConfig: SiteConfig = {
       'reverse-engineering': 'https://docs.google.com/forms/d/e/1FAIpQLScSbnxFOn3MU2qz1VTEEBMRIkqNv2H-Cfqwy9uiQXTUSxjkaQ/viewform',
       'family-feud': 'https://docs.google.com/forms/d/e/1FAIpQLSf26tKlQfLokCTwQVFoZ4UFL45Zc2EOnWW4C56Q27n1BjldnA/viewform',
       esports: 'https://docs.google.com/forms/d/e/1FAIpQLSfF1agNUBH_OtcEo7LbW-kJT0VtbbUzs2Df66rbWIDm9CWJtA/viewform',
-      'shark-tank': 'https://docs.google.com/forms/d/e/1FAIpQLSd46On5sQ57FcTo8PD3FkgWPXPwaoYM31rrYv0t2fX1KzwdYw/viewform',
       song: 'https://docs.google.com/forms/d/e/1FAIpQLSet2AWF5v4Q0yuY6uZIVgfbY2_0vdkjnydB6sz-PpImFfGnqA/viewform',
       'talent-show': 'https://docs.google.com/forms/d/e/1FAIpQLSeax1p9TLbqqrwmQgzfocbLwBfUsCWaE9mIhnaFnSYiNMm4bQ/viewform',
       dance: 'https://docs.google.com/forms/d/e/1FAIpQLScbSJT-i-AU6A2Oh7nq95aCbBBWc_eblaCnfDrC0Az7NwtkTw/viewform',

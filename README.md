@@ -1,7 +1,7 @@
 # NEXUS 2026 · Where Worlds Converge
 
 Website for **NEXUS, An AI Utsav**, the flagship festival of CAADS at CHRIST (Deemed to be University), Kengeri Campus, Bangalore.
-**21 November – 5 December 2026.**
+**21 November – 7 December 2026.**
 
 ## The experience
 
