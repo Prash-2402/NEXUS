@@ -65,7 +65,7 @@ export const worlds: Record<WorldId, WorldInfo> = {
     worldName: 'World of Strategy',
     line: 'Think fast, play smart.',
     description:
-      'NEXUS Olympics, Family Feud and Copa del Nexus. Quick wit, teamwork and nerve under pressure.',
+      'NEXUS Olympics, Family Feud, Copa del Nexus and Shark Tank. Quick wit, teamwork and nerve under pressure.',
     color: '#A78BFA',
   },
   cultural: {
@@ -217,6 +217,23 @@ export const eventsData: NexusEvent[] = [
     prizeDetail: 'each for FIFA and eFootball',
     registrationEnabled: true,
     registrationUrl: form('esports'),
+  },
+  {
+    id: 'shark-tank',
+    name: 'The Venture Trial: Shark Tank',
+    world: 'non-technical',
+    summary: 'Think big, pitch bold. Convince the sharks your venture has what it takes.',
+    description:
+      'An entrepreneurial team competition: present your business idea, demonstrate the concept and convince the judges of its potential. Proposals are submitted in advance and the top 12 teams make the final.',
+    format: 'Team of exactly 4 · Top 12 in the final',
+    eligibility: 'Teams of exactly 4. Submit a business proposal for shortlisting.',
+    sessions: [{ date: '2026-12-04', time: '9:00 AM – 4:00 PM' }],
+    venue: 'Block 1 Auditorium',
+    poc: 'Prajwal S & Swetha',
+    note: 'Submit your proposal before the event. Only the top 12 shortlisted teams are invited to the final round.',
+    prize: '₹5,000',
+    registrationEnabled: true,
+    registrationUrl: form('shark-tank'),
   },
 
   // Cultural

@@ -67,6 +67,7 @@ export const siteConfig: SiteConfig = {
       'reverse-engineering': 'https://docs.google.com/forms/d/e/1FAIpQLScSbnxFOn3MU2qz1VTEEBMRIkqNv2H-Cfqwy9uiQXTUSxjkaQ/viewform',
       'family-feud': 'https://docs.google.com/forms/d/e/1FAIpQLSf26tKlQfLokCTwQVFoZ4UFL45Zc2EOnWW4C56Q27n1BjldnA/viewform',
       esports: 'https://docs.google.com/forms/d/e/1FAIpQLSfF1agNUBH_OtcEo7LbW-kJT0VtbbUzs2Df66rbWIDm9CWJtA/viewform',
+      'shark-tank': 'https://docs.google.com/forms/d/e/1FAIpQLSd46On5sQ57FcTo8PD3FkgWPXPwaoYM31rrYv0t2fX1KzwdYw/viewform',
       song: 'https://docs.google.com/forms/d/e/1FAIpQLSet2AWF5v4Q0yuY6uZIVgfbY2_0vdkjnydB6sz-PpImFfGnqA/viewform',
       'talent-show': 'https://docs.google.com/forms/d/e/1FAIpQLSeax1p9TLbqqrwmQgzfocbLwBfUsCWaE9mIhnaFnSYiNMm4bQ/viewform',
       dance: 'https://docs.google.com/forms/d/e/1FAIpQLScbSJT-i-AU6A2Oh7nq95aCbBBWc_eblaCnfDrC0Az7NwtkTw/viewform',
